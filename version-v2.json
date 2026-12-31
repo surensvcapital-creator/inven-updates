@@ -1,0 +1,15 @@
+{
+  "version": "4.537",
+  "sha256": {
+    "arm64": "e6eae4289c5d4e0870eefcacaabfa450d698e007a5060fff5147dc27cd8145f2",
+    "windows-x64": "afa2a99d339b3b3cc1c1a7fc60eaab22e493ae73509523c4ccf7a9fe34e5812f"
+  },
+  "notes": "Built-in PDF generation, original ledger comparison and safer invoice delivery.",
+  "macos_min_arch": "arm64",
+  "url": "https://github.com/surensvcapital-creator/inven-updates/releases/download/v4.537/Inven-4.537-arm64.dmg",
+  "urls": {
+    "arm64": "https://github.com/surensvcapital-creator/inven-updates/releases/download/v4.537/Inven-4.537-arm64.dmg",
+    "x86_64": "https://github.com/surensvcapital-creator/inven-updates/releases/download/v4.521/Inven-4.521-x86_64.dmg",
+    "windows-x64": "https://github.com/surensvcapital-creator/inven-updates/releases/download/v4.537/Inven-4.537-windows-x64.zip"
+  }
+}
